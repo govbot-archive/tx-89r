@@ -1,0 +1,8 @@
+Title: 89(R) HB 3233 - Introduced version - Bill Text
+Official Title: 
+Source: versions - Introduced
+Media Type: text/html
+
+================================================================================
+
+89(R) HB 3233 - Introduced version - Bill Text 89R11972 SCR-D By: Harris H.B. No. 3233 A BILL TO BE ENTITLED AN ACT relating to patient data maintained by pharmacy benefit managers. BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF TEXAS: SECTION 1.  Subchapter D, Chapter 4151, Insurance Code, is amended by adding Section 4151.1531 to read as follows: Sec. 4151.1531.  SECURITY OF PATIENT DATA. A pharmacy benefit manager may not store or process patient data for a resident of this state in a location outside of the United States. SECTION 2.  This Act takes effect September 1, 2025.

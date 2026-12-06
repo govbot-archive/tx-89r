@@ -110,6 +110,7 @@
     "division_id": "ocd-division/country:us/state:tx"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-06T02:03:10Z"
+    "logs_latest_update": "2026-12-06T02:03:10Z",
+    "text_extraction_latest_update": "2026-12-06T06:06:43.892554Z"
   }
 }
